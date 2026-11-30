@@ -1,67 +1,29 @@
-## ⚡🙋‍♂️ About Me
+# Roberto Fernandino
 
-</br>
+CEO and founder of [Intelecttus](https://intelecttus.com.br), based in Belo Horizonte, Brazil. I build backends in Python and Rust, and the infrastructure they run on.
 
-- 🔧 Backend Software Engineer.
-- 💡 Currently Working with... Web3, Blockchain, Machine Learning, Low Level Programming, Neural Networks, Cloud, Web Development.
+CEO e fundador da Intelecttus. Trabalho com backends, infra e produtos de educação e IA.
 
+## Work
 
-<hr>
-</br>
+- **[Intelecttus](https://intelecttus.com.br)** — software and applied AI, including [Intelecttus-School](https://intelecttus.com.br/educacao) (ENEM and other university entrance exams: practice exams, AI essay review, and school dashboards). GitHub: [Intelecttus-inc](https://github.com/Intelecttus-inc).
+- **Grogbot (SmartBuy)** — a private AI-agent project.
+- **Infra** — self-hosted on Dokploy. CI runs on Forgejo Actions with kaniko builds and a Zot registry (Trivy scanning, cosign signing), as a replacement for GitHub Actions. Unit tests run in Dockerfile test stages.
 
-## 📫 Find me
-- 📧 [Email](mailto:roberto.fernandino@icloud.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/roberto-fernandino-056013296/?locale=en_US)
+## Public projects
 
-<div style="display: flex; flex-direction: column; justify-content: center;">
-  <img style="width: 59%; height: 70%;" src="https://github-readme-stats.vercel.app/api?username=roberto-fernandino&show_icons=true&theme=dark">
-  <img style="width: 30%; height: 40%;" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roberto-fernandino&theme=dark">
-</div>
+- [cofre](https://github.com/roberto-fernandino/cofre) — native macOS file encryption with Touch ID. AES-256-GCM, offline, no dependencies.
+- [aicli](https://github.com/roberto-fernandino/aicli) — CLI for local models (Ollama) and API providers (OpenAI, Anthropic).
+- [rust-axum-backend-template](https://github.com/roberto-fernandino/rust-axum-backend-template) — starter template for Rust/Axum services.
+- [miniapp-chatbot-telegram-wallet](https://github.com/roberto-fernandino/miniapp-chatbot-telegram-wallet) — Telegram bot / mini-app wallet, in Rust.
 
-## 🧰 Skills
+## Stack
 
-#### Languages
-<div style="display inline-block">
-  
-  <img align="center" alt="" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" />        
-  <img align="center" alt="" height="50" width="60" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg'>
-  <img align="center" alt="" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
-  <img align="center" alt="" height="50" width="60"  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
-  <img align="center" alt="" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
-  <img align="center" alt="" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"> 
-  <img align="center" alt="" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-plain.svg" />
-                 
-</div>
+Python (FastAPI, Django), Rust (Axum), Docker, PostgreSQL, Redis, Linux. I also work with multi-agent LLM setups and run models locally.
 
-#### Tools
+## Contact
 
-<div style="display inline-block">
-  <img align="center" height="50" widht="60" src="https://icongr.am/devicon/nginx-original.svg?size=148&color=currentColor">
-  <img align="center" alt="" height="50" width="60" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg'>
-  <img align="center" alt="" height="50" width="60" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg'>
-  <img align="center" alt="" height="50" width="60" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg'>
-  <img align="center" alt="" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" /> 
-  <img align="center" alt="" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original-wordmark.svg" />
-  <img align="center" alt="" height"50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" />
-                 
-</div>
+[Email](mailto:roberto.fernandino@icloud.com) · [LinkedIn](https://www.linkedin.com/in/roberto-fernandino-056013296/) · [Intelecttus](https://intelecttus.com.br)
 
-#### Frameworks
-
-<div style="display inline-block">
-  <img align="center" alt="" height="50" width="60" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain-wordmark.svg'>
-  <img align="center" alt="" height="50" width="60" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg'>
-  <img align="center" alt="" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" />
-          
-          
-</div>
-
-#### Technologies
-
-<div style="display inline-block">
-<img align="center" alt="" height="50" width="60" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg'>
-  <img align="center" alt="" height="50" width="60" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg'>
-  <img align="center" alt="" height="50" width="60" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg'>
-  <img align="center" alt="" height="50" width="60" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg'>
-  <img align="center" alt="" height="50" width="60" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg'>
-</div>
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=roberto-fernandino&show_icons=true&theme=dark&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=roberto-fernandino&layout=compact&theme=dark&hide_border=true)
